@@ -54,7 +54,7 @@
       <div class="problem-meta"><span class="red-dot"></span> Problem 1 <span class="meta-divider"></span> Traffic signal safety</div>
       <h3>The red light issue</h3>
       <p>Can a smart intersection recognise when an approaching vehicle may fail to stop at a red light, even when the sensor data is uncertain or unreliable?</p>
-      <button class="detail-button" id="toggle-detail" aria-expanded="false" aria-controls="problem-detail">Explore the findings <span aria-hidden="true">+</span></button>
+      <a class="detail-button" href="simulation/" style="display:inline-flex;margin:0 8px 10px 0;text-decoration:none;border:1px solid #70dbc8;color:#93f7e1">Launch live simulation</a><button class="detail-button" id="toggle-detail" aria-expanded="false" aria-controls="problem-detail">Explore the findings <span aria-hidden="true">+</span></button>
      </div>
     </div>
     <div id="problem-detail" class="problem-detail" hidden>
@@ -69,7 +69,7 @@
        </div>
        <p>The range includes both sides of the stop line, so the model cannot confidently rule out a crossing. Decisions should account for that uncertainty rather than trusting a single estimated trajectory.</p>
       </div>
-      <p class="qualification"><b>Research status:</b> This is a theoretical application of TRUST-ROAD, not a field-tested result. Empirical validation and real-world safety assessment are still required.</p>
+      <p class="qualification"><b>Research status:</b> The working paper is theoretical. The <a class="source-link" href="simulation/">live synthetic testbed</a> now compares signal controllers and reports unsafe releases, delay, red/amber entries and conflicting occupancy. This is not a field-tested or certified traffic-control system.</p>
     </div>
    </article>
   </section>
