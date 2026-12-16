@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09191d">
+<meta name="description" content="Abi Kumar's research journey through smart roads, starting with the 2021 introductory paper and the 2026 TRUST-ROAD proposal.">
+<title>Explore problems | Smart Roads</title>
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<main class="frame">
+ <header class="page-header">
+  <div class="page-title"><h1>Smart road research</h1><p>Abi Kumar</p></div>
+  <a class="home" href="index.html">Back to the road</a>
+ </header>
+ <section class="milestone" aria-labelledby="foundation-title">
+  <div class="section-heading"><span class="year">2021</span><h2 id="foundation-title">Introduction to smart roads</h2></div>
+  <div class="paper foundation">
+   <div class="paper-text">
+    <div class="paper-meta">Aakanksha Chopra &amp; Abhishek Kumar</div>
+    <div class="conference">International Conference on Innovative and Sustainable Management Practices (ICIS 2021), JK Lakshmipat University, Jaipur, India · 5–6 February 2021 · pp. 165–172</div>
+    <h3>Descriptive Analysis of Various Smart Road Architechures</h3>
+    <p>The paper explored smart traffic monitoring, parking, road-based charging and energy harvesting, comparing existing technologies and the problems drivers actually faced.</p>
+    <a class="source-link" href="https://www.researchgate.net/profile/Abhishek-Kumar-483/publication/352761163_DESCRIPTIVE_ANALYSIS_OF_VARIOUS_SMART_ROAD_ARCHITECHURES/links/60d6c48c299bf1ea9ebe6b0e/DESCRIPTIVE-ANALYSIS-OF-VARIOUS-SMART-ROAD-ARCHITECHURES.pdf" target="_blank" rel="noopener noreferrer">Read the original PDF</a> <span class="link-separator">·</span> <a class="source-link" href="https://www.jimsindia.org/FacultyProfile.aspx?FacultyName=MsAakankshaChopra" target="_blank" rel="noopener noreferrer">Conference record</a>
+   </div>
+   <div class="survey">
+    <p class="survey-heading">What we found <span>Online survey · 27 respondents</span></p>
+    <div class="survey-row"><div class="metric-value">96.3%</div><div class="metric-text">Identified traffic congestion as the biggest road problem<div class="bar"><i style="--value:96.3%"></i></div></div></div>
+    <div class="survey-row"><div class="metric-value">88.9%</div><div class="metric-text">Believed AI or automated monitoring could help with traffic issues<div class="bar"><i style="--value:88.9%"></i></div></div></div>
+    <div class="survey-row"><div class="metric-value">48.1%</div><div class="metric-text">Were aware of and had used smart roads<div class="bar"><i style="--value:48.1%"></i></div></div></div>
+   </div>
+  </div>
+ </section>
+ <section class="milestone recent" aria-labelledby="security-title">
+  <div class="section-heading"><span class="year">2026</span><h2 id="security-title">Current research</h2></div>
+  <div class="paper current">
+   <div class="paper-meta">Working theoretical draft <span class="meta-dot">·</span> 23 November 2026</div>
+   <h3>TRUST-ROAD: A Trust-Adaptive and Uncertainty-Constrained Safety Architecture for Smart Road Infrastructure</h3>
+   <p>Building on the earlier research, this proposed framework explores how trustworthy sensor evidence, uncertainty-aware decisions and an independent safety check could protect smart-road operations.</p>
+   <a class="source-link" href="papers/TRUST-ROAD-working-draft.pdf" target="_blank" rel="noopener noreferrer">Read the working draft (PDF)</a>
+  </div>
+  <section class="problem-list" aria-labelledby="problems-title">
+   <div class="section-heading problems-heading"><h2 id="problems-title">Research problems</h2></div>
+   <article class="problem" id="red-light">
+    <div class="problem-summary">
+     <div class="signal-visual" aria-hidden="true">
+      <div class="road road-a"></div><div class="road road-b"></div>
+      <div class="road-dash road-dash-a"></div><div class="road-dash road-dash-b"></div>
+      <div class="crossing"></div><div class="car-mock"><i></i><b></b></div>
+      <div class="signal"><i class="red"></i><i></i><i></i></div><div class="pole"></div>
+     </div>
+     <div class="problem-copy">
+      <div class="problem-meta"><span class="red-dot"></span> Problem 1 <span class="meta-divider"></span> Traffic signal safety</div>
+      <h3>The red light issue</h3>
+      <p>Can a smart intersection recognise when an approaching vehicle may fail to stop at a red light, even when the sensor data is uncertain or unreliable?</p>
+      <button class="detail-button" id="toggle-detail" aria-expanded="false" aria-controls="problem-detail">Explore the findings <span aria-hidden="true">+</span></button>
+     </div>
+    </div>
+    <div id="problem-detail" class="problem-detail" hidden>
+      <div class="detail-intro"><h4>What the proposed approach tells us</h4><p>Trust scores assess the evidence behind observations. Plausible vehicle states are estimated rather than assuming a single prediction is true. A safety supervisor checks infrastructure decisions and can reject an uncertain action in favour of a defined fallback.</p></div>
+      <div class="example">
+       <div class="example-head"><h4>Illustrative stop-line prediction</h4><span>Model example · not a measured result</span></div>
+       <div class="inputs"><span>Distance: <b>25–30 m</b></span><span>Speed: <b>10–14 m/s</b></span><span>Acceleration: <b>−3 to 2 m/s²</b></span><span>Prediction window: <b>2 s</b></span></div>
+       <div class="range-viz" role="img" aria-label="After two seconds, predicted distance to the stop line ranges from negative seven metres, beyond the line, to positive sixteen metres, before the line.">
+        <div class="range-labels"><span>Beyond the stop line</span><span>Before the stop line</span></div>
+        <div class="range-track"><div class="range-neg"></div><div class="range-pos"></div><div class="zero-line"><span>Stop line</span></div></div>
+        <div class="range-values"><span>−7 m</span><span>16 m</span></div>
+       </div>
+       <p>The range includes both sides of the stop line, so the model cannot confidently rule out a crossing. Decisions should account for that uncertainty rather than trusting a single estimated trajectory.</p>
+      </div>
+      <p class="qualification"><b>Research status:</b> This is a theoretical application of TRUST-ROAD, not a field-tested result. Empirical validation and real-world safety assessment are still required.</p>
+    </div>
+   </article>
+  </section>
+ </section>
+</main>
+
+<script src="research.js"></script>
+</body>
+</html>
